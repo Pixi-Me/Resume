@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aryaman Chauhan - Resume</title>
+
+    <!-- Fonts & Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+
+        body {
+            background: #f4f6f9;
+            color: #222;
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        header {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            padding: 25px;
+            background: #222;
+            color: #fff;
+            border-radius: 12px;
+            margin-bottom: 22px;
+            flex-wrap: wrap;
+        }
+
+        header img {
+            height: 120px;
+            width: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #fff;
+        }
+
+        header .headline {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        header h1 {
+            font-size: 40px;
+            font-weight: 700;
+            line-height: 1.15;
+        }
+
+        header h5 {
+            font-size: 16px;
+            font-weight: 400;
+            color: #cfcfcf;
+        }
+
+        nav {
+            text-align: center;
+            margin: 18px 0 22px;
+        }
+
+        nav .nav-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            gap: 10px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #222;
+            font-weight: 600;
+            padding: 10px 14px;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+            transition: transform .2s ease, color .2s ease, background-color .2s ease;
+        }
+
+        nav a:hover {
+            background: #222;
+            color: #fff;
+            transform: translateY(5px);
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+        }
+
+        section {
+            margin-bottom: 38px;
+        }
+
+        section h2 {
+            font-size: 28px;
+            font-weight: 700;
+            color: #222;
+            display: inline-block;
+            padding-bottom: 6px;
+            border-bottom: 3px solid #444;
+            margin-bottom: 12px;
+        }
+
+        section p,
+        section li {
+            font-size: 16px;
+            color: #444;
+        }
+
+        .stacked-list {
+            margin-left: 22px;
+        }
+
+        .stacked-list li {
+            margin: 6px 0;
+        }
+
+        .experience h4,
+        .projects h4 {
+            margin-top: 14px;
+            font-size: 18px;
+            color: #111;
+        }
+
+        .projects ul,
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 14px;
+            margin-left: 0;
+            list-style: none;
+        }
+
+        .projects li,
+        .skills-grid .skill {
+            background: #d8d8d8;
+            padding: 12px 14px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+        }
+
+        .projects li strong {
+            color: #111;
+        }
+
+        .skills-grid .skill {
+            text-align: center;
+            font-weight: 600;
+            transition: transform .2s ease, background-color .2s ease;
+        }
+
+        .skills-grid .skill:hover {
+            transform: scale(1.04);
+            background: #f1f1f1;
+            cursor: pointer;
+        }
+
+        .edu-list {
+            margin-left: 0;
+            list-style: none;
+        }
+
+        .edu-list li {
+            background: #f9f9f9;
+            padding: 12px 14px;
+            border-radius: 10px;
+            margin-bottom: 10px;
+        }
+
+        #Contact {
+            display: flex;
+            gap: 18px;
+            flex-wrap: wrap;
+            margin-top: 10px;
+        }
+
+        #Contact a {
+            font-size: 28px;
+            color: #222;
+            text-decoration: none;
+            transition: transform .2s ease, color .2s ease;
+        }
+
+        #Contact a:hover {
+            transform: scale(1.15);
+            color: #0077b5;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                justify-content: center;
+                text-align: center;
+            }
+
+            header img {
+                margin-bottom: 8px;
+            }
+
+            header h1 {
+                font-size: 34px;
+            }
+
+            section h2 {
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header id="header">
+        <img src="Me.jpg" alt="Aryaman Chauhan">
+        <div class="headline">
+            <h1>Aryaman Chauhan</h1>
+            <h5>Automobile Enthusiast | Upcoming MERN Developer | Video Editor</h5>
+        </div>
+    </header>
+
+    <nav>
+        <div class="nav-grid">
+            <a href="#About">About Me</a>
+            <a href="#Experience">Experience</a>
+            <a href="#Projects">Projects</a>
+            <a href="#Skills">Skills</a>
+            <a href="#Education">Education</a>
+            <a href="#Contact">Contact</a>
+        </div>
+    </nav>
+
+    <main>
+        <section id="About">
+            <h2>About Me</h2>
+            <p><i>I am a Mechanical Engineering undergraduate at the National Institute of Technology Hamirpur (NITH),
+                    with a strong interest in both core mechanical systems and emerging technologies. Passionate about
+                    automobiles, I actively explore how software and mechanical engineering can be integrated to drive
+                    innovation in mobility and intelligent machines. Currently working on expanding my skills in coding,
+                    automation, and interdisciplinary projects that blend mechanical design with modern tech
+                    solutions.</i></p>
+            <hr>
+        </section>
+
+        <section id="Experience" class="experience">
+            <h2>Experience</h2>
+
+            <h4><b>Team .EXE | 2024–Present</b></h4>
+            <ul class="stacked-list">
+                <li><i>A technical coding club focused on competitive programming, software development, and hackathons.
+                        Contributed to skill-building sessions, collaborative coding projects, and represented the club
+                        in intra-college coding competitions.</i></li>
+            </ul>
+
+            <h4><b>Team Revanta | 2024–Present</b></h4>
+            <ul class="stacked-list">
+                <li><i>An automobile-focused student society dedicated to automotive engineering, vehicle design, and
+                        practical innovation. Participated in workshops, technical exhibitions, and team-based projects
+                        related to mobility solutions and mechanical design.</i></li>
+            </ul>
+            <hr>
+        </section>
+
+        <section id="Projects" class="projects">
+            <h2>Projects</h2>
+
+            <h4><strong>Bharat AiLaw:</strong> Web Scraper | Tester | Demonstrator</h4>
+            <ul class="stacked-list">
+                <li><i>Collaborated on Bharat AiLaw, an AI-powered legal advisory platform that interprets user-provided
+                        scenarios to generate relevant legal guidance using Indian law databases.</i></li>
+                <li><i>Built custom web scrapers to extract legal documents, case law, and statutes from verified public
+                        databases to enrich the platform’s AI knowledge base.</i></li>
+                <li><i>Conducted end-user demonstrations and usability testing, identifying key areas for improvement in
+                        scenario interpretation and UI responsiveness.</i></li>
+            </ul>
+
+            <h4><strong>HabitGuard:</strong> Co-Founder | Developer</h4>
+            <ul class="stacked-list">
+                <li><i>Co-ideated a habit-tracking mobile app aimed at promoting positive behavior change and helping
+                        users overcome negative habits through personalized progress tracking and reminders.</i></li>
+                <li><i>Contributed to early-stage planning, including feature ideation, user flow design, and behavioral
+                        psychology research to ensure user engagement and long-term habit formation.</i></li>
+                <li><i>Actively involved in prototype development discussions, defining MVP scope and collaborating with
+                        peers on tech stack selection and user interface concepts.</i></li>
+            </ul>
+
+            <h4><strong>Netflix Clone:</strong> Frontend Developer</h4>
+            <ul class="stacked-list">
+                <li><i>Developed a Netflix-inspired website clone using pure HTML and CSS, focusing on responsive
+                        layouts and modern UI design.</i></li>
+                <li><i>Implemented homepage hero/banner, navigation bar, and responsive movie grid sections resembling
+                        Netflix’s interface.</i></li>
+                <li><i>Practiced semantic HTML and modern CSS (flexbox, grid, hover states) to strengthen frontend
+                        fundamentals.</i></li>
+            </ul>
+            <hr>
+        </section>
+
+        <section id="Skills">
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div class="skill">C</div>
+                <div class="skill">Python (Basics)</div>
+                <div class="skill">HTML</div>
+                <div class="skill">CSS</div>
+                <div class="skill">JavaScript</div>
+                <div class="skill">Video Editing</div>
+                <div class="skill">3D Modeling</div>
+                <div class="skill">Ethical Hacking</div>
+            </div><br>
+            <hr>
+        </section>
+
+        <section id="Education">
+            <h2>Education</h2>
+            <ul class="edu-list">
+                <li><strong>B.Tech in Mechanical Engineering</strong> — National Institute Of Technology Hamirpur | 7.8
+                    CGPA</li>
+                <li><strong>Senior Secondary (XII)</strong> — St Mary's Convent School, Kasauli | 89%</li>
+            </ul><br>
+            <hr>
+        </section>
+
+        <section id="Contact">
+            <h2>Contact</h2>
+            <a href="tel:+917018254215" aria-label="Call"><i class="fa-solid fa-phone"></i></a>
+            <a href="mailto:24bme023@nith.ac.in" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+            <a href="https://github.com/Pixi-Me" target="_blank" rel="noopener" aria-label="GitHub"><i
+                    class="fa-brands fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/aryaman-chauhan-101916339/" target="_blank" rel="noopener"
+                aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+        </section>
+    </main>
+</body>
+
+</html>
